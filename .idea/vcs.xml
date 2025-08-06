@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/Abstract" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Encapsulation" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/EncapsulationExample" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Enum" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/KosulYapilari" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Operators" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Scanner1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Static" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Switch" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/TurDonusumu" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/arrays" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/asalSayi" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/deneme" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/exception_handling" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/inheritance" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/methods" vcs="Git" />
+  </component>
+</project>
